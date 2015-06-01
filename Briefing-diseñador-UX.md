@@ -24,7 +24,7 @@ https://twitter.com/civio/status/596333052831395841
 Buscamos a un diseñador de interacción y visual que se encargue de:
 
 * Definir y crear proceso de onboarding para una nueva base de datos, elegir/crear modelo de datos, insertar datos.
-* Cree un panel de administración para la base de datos de un usuario: crear/editar/eliminar entidades y relaciones, principalmente.
+* Crear un panel de administración para la base de datos de un usuario: crear/editar/eliminar entidades y relaciones, principalmente.
 * Crear la página de onodo.org: definiendo qué es, qué ventajas tiene y para qué sirve.
 * Crear una plantilla de presentación de los datos ‘neutral’, basándose en QM
 * ¿Ayudar a definir la interacción de la visualización de redes?
