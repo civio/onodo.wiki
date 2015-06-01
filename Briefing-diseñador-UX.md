@@ -21,7 +21,7 @@ https://twitter.com/civio/status/596333052831395841
 
 ###¿Qué necesitamos?
 
-Buscamos a un diseñador de interacción y visual que se encargue de:
+Buscamos a un diseñador visual especialista en experiencia de usuario que se encargue de:
 
 * Definir y crear proceso de onboarding para una nueva base de datos, elegir/crear modelo de datos, insertar datos.
 * Crear un panel de administración para la base de datos de un usuario: crear/editar/eliminar entidades y relaciones, principalmente.
