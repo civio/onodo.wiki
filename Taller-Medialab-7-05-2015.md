@@ -5,9 +5,9 @@
 2. Explicación básica del funcionamiento de QM y el análisis de redes de BM. Este es el campamento base. 30' básico
 
 3. Haz tus propuestas/lista tus necesidades:
-* Cada uno escribe en post-its sus peticiones/necesidades.
-* Entre todos, las vamos colocando por grupos: visualización, importación de datos, etc. 
-* Entre todos, valoramos las prioridades con puntos de colores. 
+    * Cada uno escribe en post-its sus peticiones/necesidades.
+    * Entre todos, las vamos colocando por grupos: visualización, importación de datos, etc. 
+    * Entre todos, valoramos las prioridades con puntos de colores. 
 
 OPTATIVAS (depende del tiempo y los perfiles):
 
