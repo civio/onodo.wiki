@@ -18,13 +18,7 @@ Aunque Onodo lleva mucho tiempo en nuestra cabeza, hace relativamente poco que e
 
 ![](https://elaragon.files.wordpress.com/2015/05/medialab.png?w=980&h=368)
 
-No queremos crear CON, sino PARA, así que hemos realizado dos talleres con usuarios potenciales en [Veracruz](http://www.civio.es/2014/09/dos-semanas-intensivas-de-visualizacion-de-redes-de-poder-en-el-labicmx-de-mexico-te-apuntas/) y [Madrid](http://www.civio.es/2015/04/onodo-una-plataforma-de-analisis-de-redes-replicable-y-colaborativa/) para conocer mejor sus necesidades. 
-
-<blockquote class="twitter-tweet" lang="en"><p lang="es" dir="ltr">En <a href="https://twitter.com/medialabprado">@medialabprado</a>, conociendo necesidades de periodistas, AAPP, activistas y más sobre redes - <a href="http://t.co/WEm5T4grzQ">http://t.co/WEm5T4grzQ</a> <a href="http://t.co/iK4COJYVTi">pic.twitter.com/iK4COJYVTi</a></p>&mdash; Fundación Civio (@civio) <a href="https://twitter.com/civio/status/596333052831395841">May 7, 2015</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-<blockquote class="twitter-tweet" lang="en"><p lang="es" dir="ltr">Gracias a los participantes del 1er taller <a href="http://t.co/WEm5T4grzQ">http://t.co/WEm5T4grzQ</a> Procesando muchas sugerencias sobre la plataforma <a href="http://t.co/d16zzmVXat">pic.twitter.com/d16zzmVXat</a></p>&mdash; Fundación Civio (@civio) <a href="https://twitter.com/civio/status/596614669449752576">May 8, 2015</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-Ahora mismo estamos terminando una primera versión del Roadmap que incorpore los resultados de los talleres y que guíe el desarrollo en los próximos meses. 
+No queremos crear CON, sino PARA, así que hemos realizado dos talleres con usuarios potenciales en [Veracruz](http://www.civio.es/2014/09/dos-semanas-intensivas-de-visualizacion-de-redes-de-poder-en-el-labicmx-de-mexico-te-apuntas/) y [Madrid](http://www.civio.es/2015/04/onodo-una-plataforma-de-analisis-de-redes-replicable-y-colaborativa/) para conocer mejor sus necesidades. Ahora mismo estamos terminando una primera versión del Roadmap que incorpore los resultados de los talleres y que guíe el desarrollo en los próximos meses. 
 
 ###¿Qué necesitamos?
 
