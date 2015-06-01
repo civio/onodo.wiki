@@ -23,9 +23,13 @@ https://twitter.com/civio/status/596333052831395841
 
 Buscamos a un diseñador visual especialista en experiencia de usuario que se encargue de:
 
-* Definir y crear proceso de onboarding para una nueva base de datos, elegir/crear modelo de datos, insertar datos.
-* Crear un panel de administración para la base de datos de un usuario: crear/editar/eliminar entidades y relaciones, principalmente.
-* Crear la página de onodo.org: definiendo qué es, qué ventajas tiene y para qué sirve.
-* Crear una plantilla de presentación de los datos ‘neutral’, basándose en QM
-* ¿Ayudar a definir la interacción de la visualización de redes?
-* ¿Ayudar a crear una herramienta para crear gráficos a medida?
+* Desarrollar la imagen gráfica de la web onodo.org, donde se define el proyecto y se explica sus ventajas y usos posibles.
+* Diseñar todo el proceso de interacción del usuario para crear su propia visualización, consistente en:
+* Crear/subir tu base de datos
+* Crear/editar/eliminar entidades y relaciones
+* Configurar y personalizar tu visualización
+
+En una segunda fase se contempla:
+
+* Diseñar los procesos de interacción con las visualizaciones resultantes.
+* Diseñar diferentes temas predeterminados para la personalización de las visualizaciones resultantes.
