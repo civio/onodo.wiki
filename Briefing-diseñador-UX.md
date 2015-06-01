@@ -29,6 +29,7 @@ Buscamos a un diseñador visual especialista en experiencia de usuario que se en
     * Crear/subir tu base de datos
     * Crear/editar/eliminar entidades y relaciones
     * Configurar y personalizar tu visualización
+* Incorporar instrucciones paso a paso y/o un tutorial de las principales funcionalidades para nuevos usuarios.
 
 En una segunda fase se contempla:
 
