@@ -25,9 +25,9 @@ Buscamos a un diseñador visual especialista en experiencia de usuario que se en
 
 * Desarrollar la imagen gráfica de la web onodo.org, donde se define el proyecto y se explica sus ventajas y usos posibles.
 * Diseñar todo el proceso de interacción del usuario para crear su propia visualización, consistente en:
-* Crear/subir tu base de datos
-* Crear/editar/eliminar entidades y relaciones
-* Configurar y personalizar tu visualización
+    * Crear/subir tu base de datos
+    * Crear/editar/eliminar entidades y relaciones
+    * Configurar y personalizar tu visualización
 
 En una segunda fase se contempla:
 
