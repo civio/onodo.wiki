@@ -35,3 +35,7 @@ En una segunda fase se contempla:
 
 * Diseñar los procesos de interacción con las visualizaciones resultantes.
 * Diseñar diferentes temas predeterminados para la personalización de las visualizaciones resultantes.
+
+Envíanos la propuesta técnica (incluyendo plazos) y económica a contacto@civio.es. El plazo de recepción de propuestas finaliza el 19 de Junio. 
+
+Este proyecto ha recibido financiación del Séptimo Programa Marco de la Unión Europea para investigación, desarrollo tecnológico y demostración bajo el acuerdo de subvención no. 611333.
