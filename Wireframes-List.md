@@ -1,3 +1,5 @@
+_En negrita los wireframes actualmente maquetados_
+
 ### Marketing site
 * **MS01** Index
 * **MS02** Explore
