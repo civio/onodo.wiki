@@ -16,7 +16,7 @@
 
 ### Users
 * U01 Profile
-* U02 User panel
+* **U02** User dahsboard
 * U03 Edit settings
 * U04 Edit password
 
