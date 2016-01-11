@@ -19,7 +19,7 @@ _En negrita los wireframes actualmente maquetados_
 ### Users
 * **U01** Profile
 * **U02** User dashboard
-* U03 Edit settings
+* **U03** Edit settings
 * U04 Edit password
 
 ***
@@ -28,7 +28,7 @@ _En negrita los wireframes actualmente maquetados_
 * **V01** Visualization (read mode)
 * **V01A** Visualization w/ dataset (read mode)
 * V01B Visualization share
-* V02A Visualization create
+* **V02A** Visualization create
 * **V02B** Visualization edit
 * **V02C** Visualization edit info
 * V04 Visualization embed
@@ -41,7 +41,7 @@ _En negrita los wireframes actualmente maquetados_
   * Index
   * Chapter
 * S01A Story share
-* S02 Story create
+* **S02** Story create
 * S02A Story edit
 * S03 Story edit info
 * S04 Story embed
