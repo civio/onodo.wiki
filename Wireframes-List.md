@@ -12,7 +12,7 @@ _En negrita los wireframes actualmente maquetados_
 * **A01** Signup
 * **A02** Login
 * **A03** Forget password
-* A04 New password
+* **A04** New password
 
 ***
 
@@ -20,14 +20,14 @@ _En negrita los wireframes actualmente maquetados_
 * **U01** Profile
 * **U02** User dashboard
 * **U03** Edit settings
-* U04 Edit password
+* **U04** Edit password
 
 ***
 
 ### Visualizations
 * **V01** Visualization (read mode)
 * **V01A** Visualization w/ dataset (read mode)
-* V01B Visualization share
+* **V01B** Visualization share
 * **V02A** Visualization create
 * **V02B** Visualization edit
 * **V02C** Visualization edit info
